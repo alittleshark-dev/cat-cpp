@@ -49,7 +49,7 @@
 当 while
 声明猫猫类喵 class
 公开声明喵 public
-私有的喵 
+私有的喵 private 
 // 函数
 返回 return
 ```
