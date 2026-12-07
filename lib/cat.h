@@ -15,6 +15,7 @@
 #define 取模 %
 #define 喵 {
 #define 结束喵 }
+#define 类结束喵 };
 #define 逗号 ,
 #define 喵呜 ;
 
