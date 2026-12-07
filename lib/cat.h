@@ -1,3 +1,4 @@
+// Copyright © 2026 alittleshark
 #define 小猫命名空间喵 namespace cat
 #define 使用 using
 // 符号
