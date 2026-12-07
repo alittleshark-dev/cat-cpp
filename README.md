@@ -59,3 +59,4 @@
 ---
 
 本项目使用GPLv3开源
+copyright © 2026 alittleshark-dev
